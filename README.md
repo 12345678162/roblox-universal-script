@@ -11,7 +11,7 @@ loadstring(game:HttpGet("https://gh-proxy.com/https://raw.githubusercontent.com/
 短加载器：
 
 ```lua
-loadstring(game:HttpGet("https://gh-proxy.com/https://raw.githubusercontent.com/12345678162/roblox-universal-script/main/Load.lua"))()
+loadstring(game:HttpGet("https://gh-proxy.com/https://raw.githubusercontent.com/12345678162/roblox-universal-script/main/Loader.lua"))()
 ```
 
 GitHub 原始直链：
@@ -23,7 +23,8 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/12345678162/roblox-un
 ## 文件
 
 - `RobloxUniversal_Protected.lua`：主脚本（受保护版本）
-- `Load.lua`：一行加载器
+- `Loader.lua`：加速短加载器
+- `Load.lua`：旧加载器
 
 ## 功能
 
