@@ -1,0 +1,6 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://raw.githubusercontent.com/12345678162/roblox-universal-script/main/egg-guest/egg-guest-reset.apk",
+  "notes": "1. 支持 Root 手机（Magisk/KernelSU/APatch），没装 Shizuku 也能用\n2. 新增强制更新检查：打开软件自动检查新版本\n3. 修复若干细节"
+}
