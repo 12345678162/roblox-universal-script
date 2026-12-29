@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "apkUrl": "https://raw.githubusercontent.com/12345678162/roblox-universal-script/main/egg-guest/egg-guest-reset.apk",
-  "notes": "1. 改设备ID修复：改用 shell（Shizuku）改系统 android_id/OAID/广告ID，改完提示顺便重置游客数据，新ID才会生效\n2. 有 root 的手机自动用 root 更高权限，额外改 settings_ssaid.xml 里的应用 SSAID（Android 8+ 应用读的是 SSAID）\n3. 修复改完设备ID显示不刷新的问题\n4. 重置仍保留游戏目录（含防封资源）"
+  "notes": "1. 全新黑白 ins 风界面：动态黑白渐变背景 + 光晕\n2. 高级入场动画（可在软件内开关）\n3. 右下角水印：大猫猫制作\n4. 新增「重置后自动重启蛋仔」选项：取消勾选 = 只清理游客数据，不启动游戏\n5. 新增登录数据快照：列出每次重置前的登录数据，可随时选一个恢复（恢复前需确认）\n6. 全新黑白渲染图标"
 }
