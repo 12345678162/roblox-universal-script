@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 7,
+  "versionName": "1.6",
   "apkUrl": "https://raw.githubusercontent.com/12345678162/roblox-universal-script/main/egg-guest/egg-guest-reset.apk",
-  "notes": "1. 新增改设备ID（防封）：随机更换 Android ID / OAID / 广告ID\n2. 支持随时恢复原始设备ID\n3. 重置游客时默认同时更换设备ID（可取消勾选）\n4. 重置只清账号数据，游戏目录原样保留（含防封资源）"
+  "notes": "1. 改设备ID修复：改用 shell（Shizuku）改系统 android_id/OAID/广告ID，改完提示顺便重置游客数据，新ID才会生效\n2. 有 root 的手机自动用 root 更高权限，额外改 settings_ssaid.xml 里的应用 SSAID（Android 8+ 应用读的是 SSAID）\n3. 修复改完设备ID显示不刷新的问题\n4. 重置仍保留游戏目录（含防封资源）"
 }
