@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 5,
+  "versionName": "1.4",
   "apkUrl": "https://raw.githubusercontent.com/12345678162/roblox-universal-script/main/egg-guest/egg-guest-reset.apk",
-  "notes": "1. 新增内置身份证：点「获取身份证」随机抽一个，可分别复制名字和身份证号\n2. 身份证数据已打包进 APK，离线可用\n3. 支持 Shizuku / Root 两种方式重置游客"
+  "notes": "1. 新增改设备ID（防封）：随机更换 Android ID / OAID / 广告ID\n2. 支持随时恢复原始设备ID\n3. 重置游客时默认同时更换设备ID（可取消勾选）\n4. 重置只清账号数据，游戏目录原样保留（含防封资源）"
 }
